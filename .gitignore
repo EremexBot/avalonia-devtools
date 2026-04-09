@@ -19,23 +19,11 @@ obj.NetCoreWindows
 TestResults/
 TEST.xml
 
-\Source\API.TopoR\Algorithms\_Release\
-/Source/API.TopoR/Algorithms/_Debug/
-/Source/API.TopoR/Algorithms/ToporAPI/dlldata.c
-/Source/API.TopoR/Algorithms/ToporAPI/ToporAPI_i.c
-/Source/API.TopoR/Algorithms/ToporAPI/ToporAPI_i.h
-/Source/API.TopoR/Algorithms/ToporAPI/ToporAPI_p.c
-/Source/API.TopoR/Algorithms/tg/tg.aps
 /Assemblies
 /**/Generated
 #include nuget executable
 !NuGet.exe
 
-#HostingBin
-/Source/ECADEnterprise/HostingBin/log*
-/Source/ECADEnterprise/HostingBin/Services/
-/Source/ECADEnterprise/HostingBin/Default.*/
-/Source/ECADEnterprise/HostingBin/Extensions/
 
 #nuget packages directory
 packages
@@ -76,24 +64,8 @@ Desktop.ini
 # VS folder
 .vs
 
-# Idea folder
-.idea
-/Tests/IprServer_3.4.48084.0315/domains
-/Tests/IprServer_3.4.48084.0315
-/Source/Eremex.Avalonia.Controls/Common/CommonSimOneFiles/Lib
-/Source/Eremex.Avalonia.Controls/Common/CommonSimOneFiles
 
 #users solutions
 My*.sln
 My*.slnf
 
-/Source/LaunchInstaller/LaunchInstaller/*.*
-/Source/LaunchInstaller/x64/Debug/*.*
-/Source/LaunchInstaller/Debug/*.*
-/Source/LaunchInstaller/LaunchInstaller.aps
-/Source/LaunchInstaller/source.zip
-/Source/DeltaDesign.Setup/Properties/launchSettings.json
-
-# COCO/R Grammar
-/Source/Eremex.Avalonia.Controls/Data/Filtering/Internal/Parser/*.old
-/Source/Eremex.Avalonia.Controls.BuildTasks/Eremex.Avalonia.Controls.targets
