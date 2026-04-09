@@ -1,0 +1,99 @@
+# User-specific files
+*.suo
+*.user
+*.sln.docstates
+*.bak
+
+# Build results
+.nuget
+Bin
+bin
+Source/Bin
+Source/CommonSimOneFiles
+SourceProduction
+obj
+obj.NetCore
+obj.NetCoreWindows
+.cr
+.cache
+TestResults/
+TEST.xml
+
+\Source\API.TopoR\Algorithms\_Release\
+/Source/API.TopoR/Algorithms/_Debug/
+/Source/API.TopoR/Algorithms/ToporAPI/dlldata.c
+/Source/API.TopoR/Algorithms/ToporAPI/ToporAPI_i.c
+/Source/API.TopoR/Algorithms/ToporAPI/ToporAPI_i.h
+/Source/API.TopoR/Algorithms/ToporAPI/ToporAPI_p.c
+/Source/API.TopoR/Algorithms/tg/tg.aps
+/Assemblies
+/**/Generated
+#include nuget executable
+!NuGet.exe
+
+#HostingBin
+/Source/ECADEnterprise/HostingBin/log*
+/Source/ECADEnterprise/HostingBin/Services/
+/Source/ECADEnterprise/HostingBin/Default.*/
+/Source/ECADEnterprise/HostingBin/Extensions/
+
+#nuget packages directory
+packages
+
+#include package target files which may be required for msbuild
+!packages/*.targets
+
+# ReSharper
+_ReSharper*/
+*.ReSharper
+
+# TeamCity
+_TeamCity*
+
+# DotCover is a Code Coverage Tool
+*.dotCover
+
+# Click-Once directory
+publish/
+
+# Publish Web Output
+*.Publish.xml
+*.pubxml
+
+# Backup & report files from converting an old project file to a newer
+_UpgradeReport_Files/
+Backup*/
+UpgradeLog*.XML
+UpgradeLog*.htm
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# VS folder
+.vs
+
+# Idea folder
+.idea
+/Tests/IprServer_3.4.48084.0315/domains
+/Tests/IprServer_3.4.48084.0315
+/Source/Eremex.Avalonia.Controls/Common/CommonSimOneFiles/Lib
+/Source/Eremex.Avalonia.Controls/Common/CommonSimOneFiles
+
+#users solutions
+My*.sln
+My*.slnf
+
+/Source/LaunchInstaller/LaunchInstaller/*.*
+/Source/LaunchInstaller/x64/Debug/*.*
+/Source/LaunchInstaller/Debug/*.*
+/Source/LaunchInstaller/LaunchInstaller.aps
+/Source/LaunchInstaller/source.zip
+/Source/DeltaDesign.Setup/Properties/launchSettings.json
+
+# COCO/R Grammar
+/Source/Eremex.Avalonia.Controls/Data/Filtering/Internal/Parser/*.old
+/Source/Eremex.Avalonia.Controls.BuildTasks/Eremex.Avalonia.Controls.targets

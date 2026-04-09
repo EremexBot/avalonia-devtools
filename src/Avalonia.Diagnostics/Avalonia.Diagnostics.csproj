@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Avalonia</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+          <PackageReference Include="Avalonia"/>
+ 	  <PackageReference Include="Avalonia.Controls.DataGrid" />
+          <PackageReference Include="Avalonia.Controls.ColorPicker"/>
+          <PackageReference Include="Avalonia.Themes.Simple"/>
+  </ItemGroup>
+
+<PropertyGroup>
+  <SignAssembly>true</SignAssembly>
+  <AssemblyOriginatorKeyFile>avalonia.snk</AssemblyOriginatorKeyFile>
+</PropertyGroup>
+
+</Project>
